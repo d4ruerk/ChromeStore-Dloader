@@ -189,14 +189,14 @@ test('Chrome and Firefox manifests validate cleanly and reference existing files
   const firefoxManifest = JSON.parse(fs.readFileSync(new URL('../manifest.firefox.json', import.meta.url), 'utf8'));
 
   assert.equal(chromeManifest.manifest_version, 3);
-  assert.equal(chromeManifest.version, '1.0.1');
+  assert.equal(chromeManifest.version, '1.0.2');
   assert.ok(chromeManifest.permissions.includes('downloads.ui'));
   assert.ok(chromeManifest.permissions.includes('offscreen'));
   assert.equal(chromeManifest.chrome_url_overrides.downloads, 'ui/dashboard/dashboard.html');
   assert.ok(fs.existsSync(new URL(`../${chromeManifest.background.service_worker}`, import.meta.url)));
 
   assert.equal(firefoxManifest.manifest_version, 3);
-  assert.equal(firefoxManifest.version, '1.0.1');
+  assert.equal(firefoxManifest.version, '1.0.2');
   assert.ok(!firefoxManifest.permissions.includes('offscreen'));
   assert.ok(!firefoxManifest.permissions.includes('downloads.ui'));
   assert.deepEqual(firefoxManifest.browser_specific_settings.gecko.data_collection_permissions.required, ['none']);

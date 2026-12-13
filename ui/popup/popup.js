@@ -3,7 +3,7 @@ import { ext, callApi } from '../../utils/compat.js';
 import { EXTENSION_VERSION } from '../../utils/build-config.js';
 import { applyI18n, formatBytes, formatSpeed, loadLocale, t } from '../shared/i18n.js';
 
-const KOFI_URL = 'https://ko-fi.com/d4ruerk1';
+const KOFI_URL = 'https://ko-fi.com/d4ruerk';
 
 const els = {
   settingsBtn: document.getElementById('settingsBtn'),

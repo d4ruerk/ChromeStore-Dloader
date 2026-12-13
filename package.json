@@ -1,6 +1,6 @@
 {
   "name": "dloader",
-  "version": "1.0.1",
+  "version": "1.0.2",
   "description": "Cross-browser Manifest V3 advanced download manager with multi-connection HTTP/HTTPS engine, pure-JS BitTorrent/WebTorrent support, and opt-in media stream detector.",
   "type": "module",
   "private": true,

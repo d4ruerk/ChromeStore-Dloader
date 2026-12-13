@@ -1,7 +1,7 @@
 # Privacy Policy & Legal Compliance / Informativa sulla Privacy
 
 **Extension / Estensione**: Dloader  
-**Developer / Sviluppatore**: d4ruerk1  
+**Developer / Sviluppatore**: d4ruerk  
 **License / Licenza**: GPL-3.0  
 **Last updated / Ultimo aggiornamento**: 2026-12-07  
 
